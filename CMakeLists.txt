@@ -31,6 +31,8 @@ target_compile_options(horde_warnings INTERFACE
 add_library(horde_sim STATIC
     src/sim/simulation.h
     src/sim/simulation.cpp
+    src/sim/enemies.h
+    src/sim/enemies.cpp
 )
 target_include_directories(horde_sim PUBLIC src)
 target_link_libraries(horde_sim PRIVATE horde_warnings)
