@@ -2,17 +2,17 @@
 
 #include <cassert>
 
-bool Enemies::createEnemy(float startHealth, float startVelX, float startVelY, float startPosX, float startPosY) {
+bool Enemies::createEnemy(float startHealth, float startPosX, float startPosY) {
 	if(count >= maxCount) {
 		return false;
 	}
 	health[count] = startHealth;
-	velX[count] = startVelX;
-	velY[count] = startVelY;
 	posX[count] = startPosX;
 	posY[count] = startPosY;
 	prevX[count] = startPosX;
 	prevY[count] = startPosY;
+	velX[count] = 0;
+	velY[count] = 0;
 	count++;
 	return true;
 }

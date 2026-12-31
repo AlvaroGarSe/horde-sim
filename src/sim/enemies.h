@@ -25,7 +25,7 @@ public:
 		prevY.resize(maxCount);
 	}
 
-	bool createEnemy(float startHealth, float startVelX, float startVelY, float startPosX, float startPosY);
+	bool createEnemy(float startHealth, float startPosX, float startPosY);
 
 	void removeEnemy(int index);
 
